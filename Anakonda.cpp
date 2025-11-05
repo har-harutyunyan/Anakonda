@@ -6,6 +6,7 @@
 #include <stdexcept>
 #include <vector>
 
+
 /*
     Mini interpreter with:
         - Arithmetic expressions
@@ -16,7 +17,9 @@
     Recursive descent parser for a small script language.
 */
 
+
 using namespace std;
+
 
 // -----------------------------------
 //  TOKEN DEFINITIONS
@@ -42,9 +45,12 @@ struct Token {
     Token(TokenType t = TokenType::END, const string& v = "") : type(t), value(v) {}
 };
 
+
 // -----------------------------------
 //  VARIABLE DEFINITION
 // -----------------------------------
+
+
 class Variable {
 private:
     variant<int, string> value;
@@ -99,9 +105,12 @@ public:
     }
 };
 
+
 // -----------------------------------
 //  LEXER
 // -----------------------------------
+
+
 class Lexer {
 public:
     string text;
@@ -176,9 +185,12 @@ public:
     }
 };
 
+
 // -----------------------------------
 //  PARSER / INTERPRETER
 // -----------------------------------
+
+
 class Parser {
 public:
     Lexer lexer;
@@ -420,9 +432,12 @@ public:
     }
 };
 
+
 // -----------------------------------
 //  MAIN FUNCTION
 // -----------------------------------
+
+
 int main() {
     cout << "Enter your script (end with Ctrl+D):" << endl;
 
@@ -441,6 +456,8 @@ int main() {
     }
     return 0;
 }
+
+
 /*
     HOW TO RUN
     -----------
